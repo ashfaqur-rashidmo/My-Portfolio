@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-label="Azure AI Fundamentals certificate preview">
+  <defs>
+    <linearGradient id="outer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9eaf5"/>
+      <stop offset="100%" stop-color="#d7dbe9"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="640" fill="url(#outer)"/>
+  <rect x="34" y="34" width="832" height="572" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <rect x="50" y="50" width="800" height="540" rx="6" fill="none" stroke="#0284c7" stroke-opacity=".35" stroke-width="1.5"/>
+  <circle cx="78" cy="78" r="6" fill="#0284c7"/><circle cx="822" cy="78" r="6" fill="#0284c7"/>
+  <circle cx="78" cy="562" r="6" fill="#0284c7"/><circle cx="822" cy="562" r="6" fill="#0284c7"/>
+  <text x="450" y="140" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="38" letter-spacing="10" fill="#0284c7">CERTIFICATE</text>
+  <text x="450" y="172" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="6" fill="#64748b">OF COMPLETION</text>
+  <text x="450" y="250" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#64748b">This is proudly presented to</text>
+  <text x="450" y="308" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#0f172a">MD. ASHFAQUR RASHID</text>
+  <path d="M270 330h360" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="450" y="380" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#334155">Azure AI Fundamentals</text>
+  <text x="450" y="412" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94a3b8">for successful completion of the programme requirements</text>
+  <circle cx="740" cy="500" r="54" fill="none" stroke="#0284c7" stroke-width="3" opacity=".75"/>
+  <circle cx="740" cy="500" r="42" fill="#0284c7" fill-opacity=".08"/>
+  <text x="740" y="508" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0284c7">MR</text>
+  <path d="M150 512h190" stroke="#94a3b8" stroke-width="2"/>
+  <text x="245" y="540" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748b">Issuer Signature</text>
+  <text x="108" y="575" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">ISSUE DATE — DEMO</text>
+  <text x="792" y="575" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94a3b8">CREDENTIAL — SAMPLE</text>
+</svg>

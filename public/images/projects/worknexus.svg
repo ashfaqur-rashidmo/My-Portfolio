@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="WorkNexus / HireLoop cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+    </pattern>
+    <radialGradient id="glow" cx="70%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <circle cx="1010" cy="110" r="190" fill="#ffffff" fill-opacity=".05"/>
+  <circle cx="1050" cy="600" r="120" fill="#ffffff" fill-opacity=".05"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="4">
+      <circle cx="300" cy="250" r="18"/><circle cx="470" cy="205" r="18"/><circle cx="600" cy="300" r="18"/><circle cx="430" cy="360" r="18"/>
+      <path d="M316 258l138-40M486 218l100 72M584 312l-140 42M414 353l-98-88"/>
+    </g>
+  <text x="72" y="94" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="6" fill="#ffffff" opacity=".75">RECRUITMENT PLATFORM</text>
+  <text x="72" y="592" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#ffffff">WorkNexus / HireLoop</text>
+  <rect x="72" y="626" width="64" height="5" rx="2.5" fill="#ffffff" opacity=".7"/>
+</svg>

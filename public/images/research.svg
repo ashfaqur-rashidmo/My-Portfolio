@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Association rule mining visualisation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#312e81"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <g stroke="#a5b4fc" stroke-width="2" opacity=".45">
+    <path d="M250 200L520 160M250 200L470 400M520 160L790 230M470 400L790 230M470 400L700 520M790 230L700 520M520 160L700 520"/>
+  </g>
+  <g fill="#818cf8">
+    <circle cx="250" cy="200" r="22"/><circle cx="520" cy="160" r="16"/><circle cx="470" cy="400" r="18"/><circle cx="790" cy="230" r="24"/><circle cx="700" cy="520" r="16"/>
+  </g>
+  <g font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#ffffff" opacity=".85">
+    <text x="226" y="254">item A</text><text x="500" y="132">item B</text><text x="444" y="440">item C</text><text x="764" y="278">item D</text><text x="676" y="558">item E</text>
+  </g>
+  <rect x="880" y="120" width="250" height="400" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="908" y="164" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#a5b4fc">MINED RULES</text>
+  <g font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="908" y="214">{A, B} → D</text><text x="908" y="262">{C} → D, E</text><text x="908" y="310">{B, E} → A</text><text x="908" y="358">{A, C} → D</text><text x="908" y="406">{D} → B, E</text>
+  </g>
+  <g font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8"><text x="908" y="470">support · confidence · lift</text></g>
+  <text x="72" y="610" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Association Rule Mining</text>
+</svg>

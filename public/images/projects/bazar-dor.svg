@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Bazar Dor cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="1020" cy="100" r="190" fill="#fff" fill-opacity=".05"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 270h240l-20 200H320z"/><path d="M360 270v-40a60 60 0 0 1 120 0v40"/><path d="M370 330h100"/><path d="M420 370v60"/>
+  </g>
+  <text x="72" y="94" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="6" fill="#fff" opacity=".75">LOCAL MARKETPLACE</text>
+  <text x="72" y="596" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="700" fill="#fff">Bazar Dor</text>
+  <rect x="72" y="626" width="64" height="5" rx="2.5" fill="#fff" opacity=".7"/>
+</svg>

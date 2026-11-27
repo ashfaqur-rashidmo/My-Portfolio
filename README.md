@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Md. Ashfaqur Rashid — Professional Portfolio
 
-## Getting Started
+A premium developer portfolio built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **Motion**, and **Lucide icons**. Includes a complete light/dark theme, a branded AR loader, and a frontend-only admin demonstration.
 
-First, run the development server:
+> **Honest content policy:** no professional experience, achievements, publications or certifications are invented. Project details, social handles and certificates that were not supplied are clearly marked as editable placeholders. The contact form validates locally and does **not** send messages. Admin edits are in-memory only and are **not saved**.
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Verify with `npm run lint && npm run build && npm run start`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Routes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | Purpose |
+| --- | --- |
+| `/` | Hero, computed stats, about preview, featured projects, skills, research interests, coding profile, certificates, CTA |
+| `/about` | Biography, IIUC education, research interests, technical journey, philosophy, career goals |
+| `/skills` | Frontend / Backend / Programming / Tools |
+| `/projects` | Five project entries with category filtering |
+| `/projects/[slug]` | Dynamic detail pages with honest empty states |
+| `/research` | Interests, methodology, research projects (empty state), publications (empty state) |
+| `/education` | IIUC degree, timeline, coursework, certifications |
+| `/contact` | Contact channels + Zod-validated form with honest success state |
+| `/certificates` | Sample certificate gallery, clearly labeled |
+| `/admin` | Frontend CRUD demonstration for projects, skills, education, research, messages, settings |
 
-## Learn More
+## Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/                  routes and global layout (providers, navbar, footer)
+components/
+  portfolio/          hero, project/skill cards, GitHub overview, contact form, grid
+  admin/              shell and in-memory CRUD dashboard
+  ui/                 reusable primitives (Card, Badge, EmptyState, Skeleton)
+  Navbar.tsx, footer.tsx, Hero-Section.tsx, loader*, theme*, reveal
+data/                 all content separated from UI
+  profile, projects, skills, education, research, certificates, admin-mock, index, types
+lib/                  format + utilities
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Stats in `data/index.ts` are computed from records — nothing is hard-coded.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Icon assets
 
-## Deploy on Vercel
+The hero social rails use free line icons downloaded from **IconScout** and stored locally in
+`public/images/social/` (Codeforces, CodeChef, LeetCode, AtCoder). They are inverted in dark
+mode for contrast. See each icon's page on IconScout for its license details.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Theme, motion and loader
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Deep navy / electric blue / purple & cyan palette; light = white/soft gray, dark = deep navy
+- Theme preference is applied before hydration (`theme-script.tsx`) and toggled client-side
+- `motion` powers scroll reveals and entrance animations; `prefers-reduced-motion` disables motion
+- `LoaderProvider` shows the branded AR loader on first visit, internal navigation, and deployed links
+
+## Placeholders to replace
+
+- `data/profile.ts` — LeetCode and CodeChef URLs (`null`), real social handles, CV path
+- `data/projects.ts` — descriptions, technologies, features, screenshots, GitHub/live links
+- `data/education.ts` — coursework list, earlier education, certifications
+- `data/research.ts` — current research projects, publications when available
+- `data/certificates.ts` — sample records with `SAMPLE-` IDs
+- `public/images/ashfaq11.jpg`, `public/images/Logo/logo1.png`, project artwork, CV PDF
+
+## Dependencies added beyond the scaffold
+
+- `react-hook-form`, `@hookform/resolvers`, `zod` — validated contact form
+
+MongoDB and real authentication are intentionally not wired in this phase; the data layer is centralized so database queries can replace static imports later without touching the UI.
