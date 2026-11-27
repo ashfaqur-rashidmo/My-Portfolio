@@ -126,12 +126,12 @@ const HeroSection = () => {
       {/* Bottom gradient */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b1020]/85 via-[#0b1020]/5 to-transparent" />
 
-      {/* Professional title */}
+      {/* Professional title
       <div className="absolute inset-x-0 bottom-0 px-5 pb-5 text-center">
         <p className="font-display text-sm font-semibold tracking-wide text-white sm:text-base">
           Full-Stack Web Developer
         </p>
-      </div>
+      </div> */}
     </div>
   </div>
 </Reveal>

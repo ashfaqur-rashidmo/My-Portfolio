@@ -177,8 +177,8 @@
     @apply font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1];
   }
   .section-lead {
-    @apply mt-4 max-w-2xl text-[15px] leading-7 text-muted-foreground sm:text-base;
-  }
+  @apply mt-4 w-full max-w-none text-[15px] leading-7 text-muted-foreground sm:text-base;
+}
   .surface-card {
     @apply rounded-2xl border border-border bg-card/90 shadow-[0_1px_2px_rgba(15,23,42,0.04)] backdrop-blur-sm;
   }

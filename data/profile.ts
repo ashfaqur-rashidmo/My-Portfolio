@@ -33,8 +33,7 @@ export const profile = {
     email: "mailto:ashfaqurrashid1@gmail.com",
   },
   introduction: [
-    "I am a Computer Science undergraduate at IIUC and a full-stack web developer interested in building software that is both useful and well engineered. My work spans modern web applications and research-oriented exploration in image processing and machine learning.",
-    "I enjoy taking an idea end to end — shaping the interface, modelling the data, building the API, and thinking carefully about how the result will be used. Alongside development, I am building a research foundation in medical image processing and computer vision, with the long-term goal of higher study and a career that connects research with software engineering.",
+    "I am a Computer Science undergraduate at the International Islamic University Chittagong (IIUC), passionate about full-stack web development and software engineering. I enjoy transforming ideas into practical web applications by combining intuitive frontend interfaces with reliable backend systems. I work with modern web technologies to develop responsive applications, design databases, build APIs, and implement complete application functionality. I value clean code, problem-solving, and creating user-focused solutions that address real-world needs. Beyond development, I am continuously strengthening my knowledge of software engineering principles, system design, and software architecture. My long-term goal is to become a skilled software engineer capable of designing, building, and maintaining scalable, reliable, and well-structured software systems.",
   ],
   journey: [
     {
